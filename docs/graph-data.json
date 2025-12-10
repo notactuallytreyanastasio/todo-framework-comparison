@@ -1,1 +1,130 @@
-{"nodes":[],"edges":[]}
+{
+  "nodes": [
+    {
+      "id": 1,
+      "node_type": "goal",
+      "title": "Build a nice to-do list application",
+      "description": null,
+      "status": "pending",
+      "created_at": "2025-12-10T11:24:57.525578-05:00",
+      "updated_at": "2025-12-10T11:24:57.525578-05:00",
+      "metadata_json": "{\"confidence\":95}"
+    },
+    {
+      "id": 2,
+      "node_type": "goal",
+      "title": "Compare four frameworks: React, Angular, Vanilla JS, Gleam",
+      "description": null,
+      "status": "pending",
+      "created_at": "2025-12-10T11:25:04.110906-05:00",
+      "updated_at": "2025-12-10T11:25:04.110906-05:00",
+      "metadata_json": "{\"confidence\":95}"
+    },
+    {
+      "id": 3,
+      "node_type": "decision",
+      "title": "Choose implementation order for frameworks",
+      "description": null,
+      "status": "pending",
+      "created_at": "2025-12-10T11:25:06.676002-05:00",
+      "updated_at": "2025-12-10T11:25:06.676002-05:00",
+      "metadata_json": "{\"confidence\":90}"
+    },
+    {
+      "id": 4,
+      "node_type": "observation",
+      "title": "Starting with React - most popular, good baseline",
+      "description": null,
+      "status": "pending",
+      "created_at": "2025-12-10T11:25:19.524819-05:00",
+      "updated_at": "2025-12-10T11:25:19.524819-05:00",
+      "metadata_json": "{\"confidence\":85}"
+    },
+    {
+      "id": 5,
+      "node_type": "observation",
+      "title": "Angular second - similar ecosystem, TypeScript focus",
+      "description": null,
+      "status": "pending",
+      "created_at": "2025-12-10T11:25:20.489895-05:00",
+      "updated_at": "2025-12-10T11:25:20.489895-05:00",
+      "metadata_json": "{\"confidence\":85}"
+    },
+    {
+      "id": 6,
+      "node_type": "observation",
+      "title": "Vanilla JS third - pure baseline, no dependencies",
+      "description": null,
+      "status": "pending",
+      "created_at": "2025-12-10T11:25:21.991030-05:00",
+      "updated_at": "2025-12-10T11:25:21.991030-05:00",
+      "metadata_json": "{\"confidence\":85}"
+    },
+    {
+      "id": 7,
+      "node_type": "observation",
+      "title": "Gleam last - functional approach, most unique",
+      "description": null,
+      "status": "pending",
+      "created_at": "2025-12-10T11:25:22.821325-05:00",
+      "updated_at": "2025-12-10T11:25:22.821325-05:00",
+      "metadata_json": "{\"confidence\":80}"
+    }
+  ],
+  "edges": [
+    {
+      "id": 1,
+      "from_node_id": 1,
+      "to_node_id": 2,
+      "edge_type": "leads_to",
+      "weight": 1.0,
+      "rationale": "Main goal requires framework comparison",
+      "created_at": "2025-12-10T11:25:11.615931-05:00"
+    },
+    {
+      "id": 2,
+      "from_node_id": 2,
+      "to_node_id": 3,
+      "edge_type": "leads_to",
+      "weight": 1.0,
+      "rationale": "Need to decide implementation order",
+      "created_at": "2025-12-10T11:25:13.252189-05:00"
+    },
+    {
+      "id": 3,
+      "from_node_id": 3,
+      "to_node_id": 4,
+      "edge_type": "leads_to",
+      "weight": 1.0,
+      "rationale": "Order reasoning",
+      "created_at": "2025-12-10T11:25:27.752610-05:00"
+    },
+    {
+      "id": 4,
+      "from_node_id": 3,
+      "to_node_id": 5,
+      "edge_type": "leads_to",
+      "weight": 1.0,
+      "rationale": "Order reasoning",
+      "created_at": "2025-12-10T11:25:27.760262-05:00"
+    },
+    {
+      "id": 5,
+      "from_node_id": 3,
+      "to_node_id": 6,
+      "edge_type": "leads_to",
+      "weight": 1.0,
+      "rationale": "Order reasoning",
+      "created_at": "2025-12-10T11:25:27.767684-05:00"
+    },
+    {
+      "id": 6,
+      "from_node_id": 3,
+      "to_node_id": 7,
+      "edge_type": "leads_to",
+      "weight": 1.0,
+      "rationale": "Order reasoning",
+      "created_at": "2025-12-10T11:25:27.775613-05:00"
+    }
+  ]
+}

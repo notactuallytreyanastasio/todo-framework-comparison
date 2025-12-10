@@ -1,2 +1,24 @@
 # Deciduous database (local)
 .deciduous/
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.angular/
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+
+# Gleam build
+build/
+_build/
+
+# OS files
+.DS_Store

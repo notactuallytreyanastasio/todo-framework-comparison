@@ -1,0 +1,7 @@
+2025-12-10 11:24:09 - git init
+2025-12-10 11:24:24 - git add CLAUDE.md .gitignore .claude docs
+2025-12-10 11:24:31 - git commit -m 'Initial commit with project structure'
+2025-12-10 11:24:39 - gh repo create todo-framework-comparison --public
+2025-12-10 11:24:45 - git push -u origin main
+2025-12-10 11:25:43 - git checkout -b react-todo
+2025-12-10 11:28:14 - git add .gitignore react-todo git.log
